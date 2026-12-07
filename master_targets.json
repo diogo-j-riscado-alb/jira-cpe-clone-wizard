@@ -1,6 +1,6 @@
 {
-        "master_file_version": "2.0",
-        "master_file_updated": "11/11/2026",
+	"master_file_version": "3.0",
+	"master_file_updated": "07/12/2026",
 	"versions":
 	[
 		{
@@ -177,7 +177,8 @@
 				{"platform": "GEN10", "opco": "HOT", "modelName": "GR240OG"},
 				{"platform": "GEN10", "opco": "HOT", "modelName": "GR240OH"},
 				{"platform": "GEN10", "opco": "MEO", "modelName": "GR141OH"},
-				{"platform": "GEN10", "opco": "HOT", "modelName": "XSR240OJ"}
+				{"platform": "GEN10", "opco": "HOT", "modelName": "XSR240OJ"},
+				{"platform": "GEN10", "opco": "MEO", "modelName": "GR141OHC"}
 			]
 		}
 	]
