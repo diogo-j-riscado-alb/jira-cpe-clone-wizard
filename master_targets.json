@@ -1,6 +1,6 @@
 {
-	"master_file_version": "3.0",
-	"master_file_updated": "07/12/2026",
+	"master_file_version": "4.0",
+	"master_file_updated": "14/12/2026",
 	"versions":
 	[
 		{
@@ -169,7 +169,15 @@
 		},
 		{
 			"project": "GENXPON",
-			"name": "6.2.0",
+			"name": "6.2.1",
+			"active_targets":
+			[
+				{"platform": "GEN10", "opco": "MEO", "modelName": "GR141OHC"}
+			]
+		},
+		{
+			"project": "GENXPON",
+			"name": "6.3.0",
 			"active_targets":
 			[
 				{"platform": "GEN10", "opco": "MEO", "modelName": "XSR240LNR"},
