@@ -1,6 +1,6 @@
 {
-	"master_file_version": "4.0",
-	"master_file_updated": "14/12/2026",
+	"master_file_version": "5.0",
+	"master_file_updated": "18/12/2026",
 	"versions":
 	[
 		{
@@ -121,11 +121,11 @@
 			"name": "5.1.1",
 			"active_targets":
 			[
-				{"platform": "GEN10", "opco": "AUS", "modelName": "GR140DG", "modelNameExtra1": "GR140DGM"},
-				{"platform": "GEN10", "opco": "AUS", "modelName": "XSR150DX", "modelNameExtra1": "XSR150DXM"},
-				{"platform": "GEN10", "opco": "AUS", "modelName": "GR140IG"},
-				{"platform": "GEN10", "opco": "AUS", "modelName": "GR240JH"},
-				{"platform": "GEN10", "opco": "AUS", "modelName": "XSR250GK"}
+				{"platform": "GEN8", "opco": "AUS", "modelName": "GR140DG", "modelNameExtra1": "GR140DGM"},
+				{"platform": "GEN8", "opco": "AUS", "modelName": "XSR150DX", "modelNameExtra1": "XSR150DXM"},
+				{"platform": "GEN8", "opco": "AUS", "modelName": "GR140IG"},
+				{"platform": "GEN9", "opco": "AUS", "modelName": "GR240JH"},
+				{"platform": "GEN9", "opco": "AUS", "modelName": "XSR250GK"}
 			]
 		},
 		{
