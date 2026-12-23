@@ -8,7 +8,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 JSON_FILE="$SCRIPT_DIR/master_targets.json"
 OUTPUT_FILE="$SCRIPT_DIR/targets.json"
-CLONE_WIZARD_VERSION="1.1"
+CLONE_WIZARD_VERSION="1.1.1"
 CLONE_MASTER_VERSION="1.3.0"
 CLONE_MASTER_DIR="$SCRIPT_DIR/clones-project-v${CLONE_MASTER_VERSION}"
 CLONE_MASTER_BIN="clone-master-linux"
@@ -403,7 +403,9 @@ create_targets() {
  rm -f "$tmp"
  echo "Preparing $count clone targets for $issue"
  jq -r '.[] | "  \(.project) \(.fixVersions[0]): \(.labels | join(","))"' "$OUTPUT_FILE"
- echo "Created $OUTPUT_FILE"
+ if ((DRY_RUN)); then
+  echo "Created $OUTPUT_FILE"
+ fi
  if ((DRY_RUN)); then echo 'Dry-run: Clone Master skipped.'; return 0; fi
  [[ -d "$CLONE_MASTER_DIR" ]] || fail "Clone Master directory missing: $CLONE_MASTER_DIR"
  [[ -f "$CLONE_MASTER_DIR/$CLONE_MASTER_BIN" && -x "$CLONE_MASTER_DIR/$CLONE_MASTER_BIN" ]] || fail "Clone Master binary missing or not executable: $CLONE_MASTER_BIN"

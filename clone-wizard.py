@@ -19,9 +19,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-WIZARD_VERSION = "1.1"
+WIZARD_VERSION = "1.1.1"
 MASTER_VERSION = "1.3.0"
-MASTER_BINARY = "clone-master.exe" if os.name == "nt" else "clone-master-linux"
+MASTER_BINARY = "clone-master-win.exe" if os.name == "nt" else "clone-master-linux"
 PROJECTS = ("GRUDZDGOS", "MAINSTR", "GENXPON")
 OPCOS = ("MEO", "SFR", "TELEVES", "GENERIC", "AUS", "ADO", "CBB", "HOT", "OMT", "MSS")
 ISSUE_TYPES = ("Bug", "Story", "InternalReq", "Sub-Task", "All")
@@ -323,8 +323,8 @@ def run_clone(issue: str, targets: list[dict], args: argparse.Namespace,
     print(f"Preparing {len(targets)} clone targets for {issue}")
     for target in targets:
         print(f"  {target['project']} {target['fixVersions'][0]}: {','.join(map(str, target['labels']))}")
-    print(f"Created {output}")
     if args.dry_run:
+        print(f"Created {output}")
         print("Dry-run: Clone Master skipped.")
         return 0
     binary = master_dir / MASTER_BINARY
