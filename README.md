@@ -1,6 +1,6 @@
 # Clone Wizard
 
-**Version 1.1** | **Clone Master 1.3.0**
+**Version 1.1.1** | **Clone Master 1.3.0**
 
 A Bash command-line utility that generates Jira clone destinations from `master_targets.json` and optionally invokes [Clone Master](https://github.com/daria-m-goncalves-alb/jira-clone-master).
 
@@ -29,9 +29,9 @@ The tool validates inputs, reads `master_targets.json`, creates `targets.json` f
 - Automatic inclusion of `modelNameExtra1` in labels when available.
 - Built-in `--version` and `--help` commands.
 
-## What's new in v1.1
+## What's new in v1.1.1
 
-| Area | v1.0 | v1.1 |
+| Area | v1.0 | v1.1.1 |
 | --- | --- | --- |
 | Processing | Single issue | Single and bulk modes |
 | Options | Underscore names (e.g. `--orig_issue_version`) | Hyphen names (e.g. `--orig-issue-version`) |
@@ -45,7 +45,7 @@ The tool validates inputs, reads `master_targets.json`, creates `targets.json` f
 | Clone Master | v1.2.1 | v1.3.0 |
 | Credentials | Not documented | `.env` uses `JIRA_BASE`, `JIRA_USER`, `JIRA_TOKEN` |
 
-**Breaking CLI change:** Replace underscores with hyphens in existing command-line options and automation. Version 1.1 requires **Bash**, not a generic POSIX shell.
+**Breaking CLI change:** Replace underscores with hyphens in existing command-line options and automation. Version 1.1.1 requires **Bash**, not a generic POSIX shell.
 
 ## Requirements
 
@@ -202,7 +202,7 @@ Check that `jq` and `curl` are available, destination versions and targets exist
 
 ## Version history
 
-### 1.1
+### 1.1.1
 
 Added bulk search and cloning, subtask reporting, JQL browser links, optional status/comment copying, formatted target listing, version reporting, expanded help, and Clone Master v1.3.0 integration. Standardized CLI option names to hyphens.
 
